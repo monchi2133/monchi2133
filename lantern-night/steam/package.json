@@ -1,0 +1,23 @@
+{
+  "name": "lantern-night",
+  "version": "0.1.0",
+  "description": "Lantern Night - Steam (Electron) build",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --mac --linux"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "dependencies": {
+    "steamworks.js": "^0.4.0"
+  },
+  "build": {
+    "appId": "jp.example.lanternnight",
+    "productName": "Lantern vs 1000 Monsters",
+    "files": ["main.js"],
+    "extraResources": [{ "from": "../index.html", "to": "game/index.html" }]
+  }
+}
