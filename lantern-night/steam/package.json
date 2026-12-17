@@ -16,7 +16,7 @@
   },
   "build": {
     "appId": "jp.example.lanternnight",
-    "productName": "Lantern Night",
+    "productName": "Lantern vs 1000 Monsters",
     "files": ["main.js"],
     "extraResources": [{ "from": "../index.html", "to": "game/index.html" }]
   }

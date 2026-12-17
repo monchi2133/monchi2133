@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Lantern Night</title>
-<meta name="claude:search" content="A free-to-play survivor-style action game where a lantern keeper holds off swarms of shadow creatures with light until dawn, ten minutes away. Move with a touch joystick or WASD, pick upgrades on level-up, evolve weapons, and fight a shadow king boss. Includes meta upgrades, a gacha with shown rates and pity, a season pass, daily login and a demo shop with no real charges. Bullet-heaven roguelite in a night-time storybook style.">
+<title>ひかりで倒せ！モンスター1000体</title>
+<meta name="claude:search" content="Hikari de Taose! Monster 1000-tai (Lantern vs 1000 Monsters). A free-to-play survivor-style action game where a lantern keeper holds off swarms of shadow creatures with light until dawn, ten minutes away. Move with a touch joystick or WASD, pick upgrades on level-up, evolve weapons, and fight a shadow king boss. Includes meta upgrades, a gacha with shown rates and pity, a season pass, daily login and a demo shop with no real charges. Bullet-heaven roguelite in a night-time storybook style.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -26,7 +26,7 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #tabs button{min-height:58px;font-size:13px;font-weight:900;color:var(--mut);position:relative}
 #tabs button.on{color:var(--ink);box-shadow:inset 0 3px var(--acc)}
 .dot{position:absolute;top:9px;right:22%;width:9px;height:9px;border-radius:50%;background:var(--acc)}
-h1{font:400 clamp(44px,13vw,64px)/.95 'Dela Gothic One',sans-serif;margin:10px 0 0;text-align:center;text-shadow:4px 4px 0 var(--acc)}
+h1{font:400 clamp(30px,9vw,50px)/1.15 'Dela Gothic One',sans-serif;margin:10px 0 0;text-align:center;text-shadow:4px 4px 0 var(--acc)}
 h2{font:400 26px/1.15 'Dela Gothic One',sans-serif;margin:14px 0 10px}
 h3{font-size:17px;margin:18px 0 8px}
 .sub{text-align:center;color:var(--mut);margin:8px 0 0;font-size:14px}
@@ -396,7 +396,7 @@ const claimable=()=>{const t=tierNow();let n=0;for(let i=1;i<=t;i++){if(!S.pass.
 let tab='home';
 const owned=()=>Object.keys(CHARS).filter(k=>S.chars[k]);
 const PANES={
- home:()=>{const c=CHARS[S.sel],st=S.chars[S.sel];return`<h1>LANTERN<br>NIGHT</h1><p class="sub">夜明けまで10分 ― 灯りで闇の魔物をしのげ</p>
+ home:()=>{const c=CHARS[S.sel],st=S.chars[S.sel];return`<h1>ひかりで倒せ！<br>モンスター1000体</h1><p class="sub">自動で攻撃。動くだけで10分生き残れ</p>
   <div class="charsel"><button class="arw" data-a="ch" data-d="-1" aria-label="前のキャラ">‹</button><canvas id="prev" width="320" height="320"></canvas><button class="arw" data-a="ch" data-d="1" aria-label="次のキャラ">›</button></div>
   <div class="cname"><span class="rar ${c.r}">${c.r}</span> ${c.n}${st>1?' ★'+st:''}</div><p class="cdesc">${c.d}</p>
   <button class="play" data-a="play">PLAY</button><p class="best">最高記録 ${mmss(S.best)} ／ ${fmt(S.bestKills)}体　${STEAM?'WASDで移動':'画面をドラッグで移動'}</p>
