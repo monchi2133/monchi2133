@@ -1,7 +1,7 @@
 {
-  "name": "loudness-wars",
+  "name": "lantern-night",
   "version": "0.1.0",
-  "description": "Loudness Wars - Steam (Electron) build",
+  "description": "Lantern Night - Steam (Electron) build",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
@@ -15,8 +15,8 @@
     "steamworks.js": "^0.4.0"
   },
   "build": {
-    "appId": "jp.example.loudnesswars",
-    "productName": "Loudness Wars",
+    "appId": "jp.example.lanternnight",
+    "productName": "Lantern Night",
     "files": ["main.js"],
     "extraResources": [{ "from": "../index.html", "to": "game/index.html" }]
   }
